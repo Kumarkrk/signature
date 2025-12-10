@@ -1,0 +1,235 @@
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+
+body {
+  background: #eef2f7;
+  padding: 30px;
+}
+
+h1 {
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 25px;
+  color: #1f2937;
+  font-weight: 700;
+}
+
+
+
+ul {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  list-style: none;
+  margin-bottom: 30px;
+}
+
+ul li {
+  background: white;
+  padding: 12px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  color: #374151;
+  box-shadow: 0px 4px 15px rgba(0,0,0,0.08);
+  transition: 0.2s;
+  border: 1px solid #e5e7eb;
+}
+
+ul li:hover {
+  background: #2563eb;
+  color: white;
+  transform: translateY(-2px);
+}
+
+
+
+.App {
+  max-width: 1100px;
+  margin: auto;
+}
+
+
+
+.panel-box {
+  background: white;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0px 5px 25px rgba(0,0,0,0.1);
+  margin: auto;
+  width: 90%;
+  max-width: 900px;
+  margin-top: 20px;
+}
+
+
+
+input[type="text"],
+input[type="file"] {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  margin-top: 12px;
+  margin-bottom: 20px;
+  font-size: 15px;
+  background: #f9fafb;
+}
+
+input[type="text"]:focus {
+  border-color: #2563eb;
+  outline: none;
+  background: white;
+}
+
+
+
+button {
+  background: #2563eb;
+  border: none;
+  color: white;
+  padding: 12px 22px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+  transition: 0.2s;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.12);
+}
+
+button:hover {
+  background: #1e4fc4;
+  transform: translateY(-2px);
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+
+.export-btn {
+  background: #10b981 !important;
+}
+
+.export-btn:hover {
+  background: #059669 !important;
+}
+
+/* ---------- CANVAS BOX ---------- */
+
+canvas {
+  border-radius: 10px;
+  box-shadow: 0px 4px 18px rgba(0, 0, 0, 0.08);
+  border: 1px solid #e5e7eb;
+  margin-top: 10px;
+}
+
+/* ---------- SIGNATURE PREVIEW ---------- */
+
+.signature-preview {
+  width: 100%;
+  border: 2px dashed #cbd5e1;
+  height: 170px;
+  border-radius: 12px;
+  background: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 12px;
+}
+
+.signature-preview img {
+  max-width: 250px;
+  max-height: 140px;
+  object-fit: contain;
+}
+
+/* ---------- DOCUMENT VIEWER ---------- */
+
+.document-viewer {
+  width: 100%;
+  height: 800px;
+  border-radius: 14px;
+  overflow: hidden;
+  position: relative;
+  background: #ffffff;
+  border: 1px solid #d1d5db;
+  box-shadow: 0px 5px 20px rgba(0,0,0,0.12);
+  margin-top: 20px;
+}
+
+.document-viewer canvas {
+  width: 100%;
+  height: 100%;
+}
+
+/* ---------- DRAGGABLE SIGNATURE ---------- */
+
+.draggable-signature {
+  cursor: grab;
+  opacity: 0.95;
+  filter: drop-shadow(0px 2px 6px rgba(0,0,0,0.25));
+  transition: 0.1s;
+}
+
+.draggable-signature:active {
+  cursor: grabbing;
+  transform: scale(1.02);
+}
+
+/* ---------- FILE UPLOAD BOX ---------- */
+
+.upload-box {
+  width: 100%;
+  padding: 20px;
+  border: 2px dashed #cbd5e1;
+  border-radius: 12px;
+  background: #f8fafc;
+  text-align: center;
+  cursor: pointer;
+  font-weight: 600;
+  color: #475569;
+}
+
+.upload-box:hover {
+  border-color: #2563eb;
+  background: #eff6ff;
+  color: #2563eb;
+}
+
+/* ---------- SMALL UI HELPERS ---------- */
+
+.mt-20 {
+  margin-top: 20px;
+}
+
+.center {
+  text-align: center;
+}
+.draggable-signature {
+  position: absolute;
+  cursor: grab;
+  opacity: 1 !important;          
+  filter: drop-shadow(0px 3px 6px rgba(0,0,0,0.35)); 
+  border: 2px solid #2563eb;     
+  background: white;              
+  padding: 4px;                  
+  border-radius: 6px;
+  transition: 0.15s ease-in-out;
+  z-index: 20 !important;          
+}
+
+.draggable-signature:hover {
+  transform: scale(1.05);         
+  border-color: #1e40af;          
+}
+
+.draggable-signature:active {
+  cursor: grabbing;
+  transform: scale(1.08);
+}
